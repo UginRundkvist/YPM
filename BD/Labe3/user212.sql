@@ -1,0 +1,1 @@
+GRANT SELECT ON Zerd.Settling TO user3;
