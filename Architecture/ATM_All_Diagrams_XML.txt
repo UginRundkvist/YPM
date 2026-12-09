@@ -1,0 +1,385 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram name="1. Классы" id="1">
+    <mxGraphModel page="1" pageWidth="1250" pageHeight="1040" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="Система оплаты" style="swimlane;startSize=48;horizontal=1;html=0;fontFamily=Arial;fontStyle=1;fontSize=25;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="435" y="30" width="380" height="155" />
+        </mxCell>
+        <mxCell id="3" value="+ найтиСчёт(номер): Счёт&#10;+ авторизовать(): boolean" style="text;html=0;align=left;verticalAlign=top;spacingLeft=12;fontFamily=Arial;fontSize=22;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="435" y="85" width="380" height="100" />
+        </mxCell>
+        <mxCell id="4" value="Электронное устройство" style="swimlane;startSize=48;horizontal=1;html=0;fontFamily=Arial;fontStyle=1;fontSize=25;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="35" y="325" width="360" height="180" />
+        </mxCell>
+        <mxCell id="5" value="− серийныйНомер: String&#10;+ включить()&#10;+ выключить()" style="text;html=0;align=left;verticalAlign=top;spacingLeft=12;fontFamily=Arial;fontSize=22;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="35" y="380" width="360" height="125" />
+        </mxCell>
+        <mxCell id="6" value="Банкомат" style="swimlane;startSize=48;horizontal=1;html=0;fontFamily=Arial;fontStyle=1;fontSize=25;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="450" y="325" width="350" height="240" />
+        </mxCell>
+        <mxCell id="7" value="− номер: Integer&#10;− доступен: boolean&#10;+ идентифицировать()&#10;+ снятьДеньги(сумма)&#10;+ показатьОстаток()" style="text;html=0;align=left;verticalAlign=top;spacingLeft=12;fontFamily=Arial;fontSize=22;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="450" y="380" width="350" height="185" />
+        </mxCell>
+        <mxCell id="8" value="Счёт" style="swimlane;startSize=48;horizontal=1;html=0;fontFamily=Arial;fontStyle=1;fontSize=25;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="875" y="325" width="340" height="240" />
+        </mxCell>
+        <mxCell id="9" value="− номер: String&#10;− остаток: Decimal&#10;+ проверитьPIN(pin): boolean&#10;+ получитьОстаток(): Decimal&#10;+ списать(сумма)" style="text;html=0;align=left;verticalAlign=top;spacingLeft=12;fontFamily=Arial;fontSize=22;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="875" y="380" width="340" height="185" />
+        </mxCell>
+        <mxCell id="10" value="Считыватель" style="swimlane;startSize=48;horizontal=1;html=0;fontFamily=Arial;fontStyle=1;fontSize=25;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="240" y="825" width="350" height="175" />
+        </mxCell>
+        <mxCell id="11" value="+ прочитатьКарту(): String&#10;+ вернутьКарту()" style="text;html=0;align=left;verticalAlign=top;spacingLeft=12;fontFamily=Arial;fontSize=22;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="240" y="880" width="350" height="120" />
+        </mxCell>
+        <mxCell id="12" value="Панель" style="swimlane;startSize=48;horizontal=1;html=0;fontFamily=Arial;fontStyle=1;fontSize=25;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="710" y="825" width="350" height="175" />
+        </mxCell>
+        <mxCell id="13" value="+ запроситьPIN()&#10;+ получитьВвод(): String&#10;+ показать(сообщение)" style="text;html=0;align=left;verticalAlign=top;spacingLeft=12;fontFamily=Arial;fontSize=22;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="710" y="880" width="350" height="120" />
+        </mxCell>
+        <mxCell id="14" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=diamondThin;endFill=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="625" y="325" />
+            <mxPoint as="targetPoint" x="625" y="185" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="15" value="0..*" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="615.0" y="250.0" width="70" height="40" />
+        </mxCell>
+        <mxCell id="16" value="1" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="630.0" y="190.0" width="40" height="40" />
+        </mxCell>
+        <mxCell id="17" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=diamondThin;endFill=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1045" y="325" />
+            <mxPoint as="targetPoint" x="815" y="105" />
+            <Array as="points">
+              <mxPoint x="1045" y="105" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="18" value="0..*" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1035.0" y="260.0" width="70" height="40" />
+        </mxCell>
+        <mxCell id="19" value="1" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="840.0" y="58.0" width="40" height="40" />
+        </mxCell>
+        <mxCell id="20" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=block;endFill=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="450" y="410" />
+            <mxPoint as="targetPoint" x="395" y="410" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="21" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=none;endFill=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="800" y="520" />
+            <mxPoint as="targetPoint" x="1045" y="565" />
+            <Array as="points">
+              <mxPoint x="835" y="520" />
+              <mxPoint x="835" y="625" />
+              <mxPoint x="1045" y="625" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="22" value="использует" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=22;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="845.0" y="640.0" width="180" height="40" />
+        </mxCell>
+        <mxCell id="23" value="0..*" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="795.0" y="470.0" width="60" height="40" />
+        </mxCell>
+        <mxCell id="24" value="0..*" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1047.5" y="575.0" width="65" height="40" />
+        </mxCell>
+        <mxCell id="25" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=diamondThin;endFill=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="415" y="825" />
+            <mxPoint as="targetPoint" x="535" y="565" />
+            <Array as="points">
+              <mxPoint x="415" y="690" />
+              <mxPoint x="535" y="690" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="26" value="1" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="420.0" y="765.0" width="40" height="40" />
+        </mxCell>
+        <mxCell id="27" value="1" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="540.0" y="590.0" width="40" height="40" />
+        </mxCell>
+        <mxCell id="28" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=diamondThin;endFill=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="885" y="825" />
+            <mxPoint as="targetPoint" x="715" y="565" />
+            <Array as="points">
+              <mxPoint x="885" y="690" />
+              <mxPoint x="715" y="690" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="29" value="1" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="890.0" y="765.0" width="40" height="40" />
+        </mxCell>
+        <mxCell id="30" value="1" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="720.0" y="590.0" width="40" height="40" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="2. Варианты использования" id="2">
+    <mxGraphModel page="1" pageWidth="1200" pageHeight="970" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="fillColor=none;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="340" y="40" width="810" height="900" />
+        </mxCell>
+        <mxCell id="3" value="Система оплаты через банкомат" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=27;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="355.0" y="65.0" width="780" height="40" />
+        </mxCell>
+        <mxCell id="4" value="Клиент" style="shape=umlActor;html=0;fontFamily=Arial;fontSize=25;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="100" y="390" width="70" height="125" />
+        </mxCell>
+        <mxCell id="5" value="Снять деньги" style="ellipse;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=25;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="445" y="170" width="380" height="110" />
+        </mxCell>
+        <mxCell id="6" value="Узнать остаток" style="ellipse;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=25;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="445" y="410" width="380" height="110" />
+        </mxCell>
+        <mxCell id="7" value="Завершить сеанс" style="ellipse;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=25;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="445" y="650" width="380" height="110" />
+        </mxCell>
+        <mxCell id="8" value="Идентификация&#10;клиента" style="ellipse;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=25;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="860" y="290" width="240" height="140" />
+        </mxCell>
+        <mxCell id="9" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=none;endFill=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="170" y="445" />
+            <mxPoint as="targetPoint" x="445" y="225" />
+            <Array as="points">
+              <mxPoint x="275" y="445" />
+              <mxPoint x="275" y="225" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="10" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=none;endFill=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="170" y="445" />
+            <mxPoint as="targetPoint" x="445" y="465" />
+            <Array as="points">
+              <mxPoint x="275" y="445" />
+              <mxPoint x="275" y="465" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="11" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=none;endFill=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="170" y="445" />
+            <mxPoint as="targetPoint" x="445" y="705" />
+            <Array as="points">
+              <mxPoint x="275" y="445" />
+              <mxPoint x="275" y="705" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="12" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=open;endFill=0;dashed=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="825" y="225" />
+            <mxPoint as="targetPoint" x="980" y="290" />
+            <Array as="points">
+              <mxPoint x="980" y="225" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="13" value="«include»" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=23;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="825.0" y="178.0" width="150" height="40" />
+        </mxCell>
+        <mxCell id="14" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=open;endFill=0;dashed=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="825" y="465" />
+            <mxPoint as="targetPoint" x="980" y="430" />
+            <Array as="points">
+              <mxPoint x="980" y="465" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="15" value="«include»" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=23;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="835.0" y="475.0" width="150" height="40" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="3. Последовательность" id="3">
+    <mxGraphModel page="1" pageWidth="1400" pageHeight="1250" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="Клиент" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=25;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="5" y="30" width="190" height="75" />
+        </mxCell>
+        <mxCell id="3" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=none;endFill=0;dashed=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="100" y="105" />
+            <mxPoint as="targetPoint" x="100" y="1230" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4" value=": Считыватель" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=25;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="295" y="30" width="190" height="75" />
+        </mxCell>
+        <mxCell id="5" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=none;endFill=0;dashed=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="390" y="105" />
+            <mxPoint as="targetPoint" x="390" y="1230" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6" value=": Банкомат" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=25;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="585" y="30" width="190" height="75" />
+        </mxCell>
+        <mxCell id="7" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=none;endFill=0;dashed=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="680" y="105" />
+            <mxPoint as="targetPoint" x="680" y="1230" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8" value=": Панель" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=25;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="875" y="30" width="190" height="75" />
+        </mxCell>
+        <mxCell id="9" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=none;endFill=0;dashed=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="970" y="105" />
+            <mxPoint as="targetPoint" x="970" y="1230" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="10" value=": Счёт" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=25;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1165" y="30" width="190" height="75" />
+        </mxCell>
+        <mxCell id="11" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=none;endFill=0;dashed=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1260" y="105" />
+            <mxPoint as="targetPoint" x="1260" y="1230" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="12" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="100" y="175" />
+            <mxPoint as="targetPoint" x="390" y="175" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="13" value="1: вставить карту" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="105.0" y="133.0" width="280" height="40" />
+        </mxCell>
+        <mxCell id="14" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="390" y="260" />
+            <mxPoint as="targetPoint" x="680" y="260" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="15" value="2: номер карты" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="395.0" y="218.0" width="280" height="40" />
+        </mxCell>
+        <mxCell id="16" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="680" y="345" />
+            <mxPoint as="targetPoint" x="970" y="345" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="17" value="3: запроситьPIN()" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="685.0" y="303.0" width="280" height="40" />
+        </mxCell>
+        <mxCell id="18" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="970" y="430" />
+            <mxPoint as="targetPoint" x="100" y="430" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="19" value="4: показать запрос PIN" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="105.0" y="388.0" width="860" height="40" />
+        </mxCell>
+        <mxCell id="20" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="100" y="515" />
+            <mxPoint as="targetPoint" x="970" y="515" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="21" value="5: ввести PIN" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="105.0" y="473.0" width="860" height="40" />
+        </mxCell>
+        <mxCell id="22" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="970" y="600" />
+            <mxPoint as="targetPoint" x="680" y="600" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="23" value="6: введённый PIN" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="685.0" y="558.0" width="280" height="40" />
+        </mxCell>
+        <mxCell id="24" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="680" y="685" />
+            <mxPoint as="targetPoint" x="1260" y="685" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="25" value="7: проверитьPIN(pin)" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="685.0" y="643.0" width="570" height="40" />
+        </mxCell>
+        <mxCell id="26" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=open;endFill=0;dashed=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1260" y="770" />
+            <mxPoint as="targetPoint" x="680" y="770" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="27" value="8: результат проверки" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="685.0" y="728.0" width="570" height="40" />
+        </mxCell>
+        <mxCell id="28" value="" style="fillColor=none;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="815" width="1340" height="375" />
+        </mxCell>
+        <mxCell id="29" value="alt" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=23;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="45.0" y="820.0" width="90" height="40" />
+        </mxCell>
+        <mxCell id="30" value="[PIN верен]" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=23;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="240.0" y="820.0" width="400" height="40" />
+        </mxCell>
+        <mxCell id="31" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="680" y="915" />
+            <mxPoint as="targetPoint" x="970" y="915" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="32" value="9: показать меню" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="685.0" y="873.0" width="280" height="40" />
+        </mxCell>
+        <mxCell id="33" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=none;endFill=0;dashed=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="30" y="975" />
+            <mxPoint as="targetPoint" x="1370" y="975" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="34" value="[PIN неверен]" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=23;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="240.0" y="985.0" width="400" height="40" />
+        </mxCell>
+        <mxCell id="35" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="680" y="1080" />
+            <mxPoint as="targetPoint" x="970" y="1080" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="36" value="10: показать ошибку" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="685.0" y="1038.0" width="280" height="40" />
+        </mxCell>
+        <mxCell id="37" value="" style="html=0;fontFamily=Arial;fontSize=21;endArrow=open;endFill=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="680" y="1160" />
+            <mxPoint as="targetPoint" x="390" y="1160" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="38" value="11: вернутьКарту()" style="text;html=0;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="395.0" y="1118.0" width="280" height="40" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
